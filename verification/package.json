@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@google-cloud/vision": "^5.3.5",
+    "dotenv": "^17.4.1"
+  }
+}

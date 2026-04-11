@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <titleCheck Verification</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Check Verification</h1>
+      <p class="subtitle">Please fill all required fields carefully</p>
+
+      <form method="POST" action="/check" class="cheque" enctype="multipart/form-data">
+
+        <!-- Account Number -->
+        <div class="form-group">
+          <label for="account_number">
+            Account Number <span class="required">*</span>
+          </label>
+
+          <input
+            type="number"
+            name="account_number"
+            id="account_number"
+            placeholder="Enter your account number"
+            min="1000000000"
+            max="9999999999999"
+            autocomplete="off"
+            required
+          />
+
+          <small class="helper-text">
+            Must be 10–13 digits long
+          </small>
+        </div>
+
+        <!-- File Upload -->
+        <div class="form-group">
+          <label>
+            Cheque Image <span class="required">*</span>
+          </label>
+
+          <div class="drop-zone">
+            <span class="drop-zone__prompt">
+              Drop cheque image here or click to upload
+            </span>
+
+            <input
+              type="file"
+              name="myFile"
+              class="drop-zone__input"
+              accept="image/*,application/pdf"
+              required
+            />
+          </div>
+
+          <small class="helper-text">
+            Upload clear image or PDF (JPG, PNG, PDF)
+          </small>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn-grad submit">
+          Submit for Verification
+        </button>
+
+      </form>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
