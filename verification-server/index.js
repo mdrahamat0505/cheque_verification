@@ -23,15 +23,15 @@ app.post("/check", (req, res) => {
         if (err) return res.status(500).send("Upload Error");
 
         // 1. Point to your .venv Python (use the absolute path)
-
+//D:\document\cheque_verification\verification
         //D:\document\Automated-Cheque-Verification-master\cheque-verification\main.py
-        const pythonPath = "D:\\document\\Automated-Cheque-Verification-master\\cheque-verification\\.venv\\Scripts\\python.exe";
+        const pythonPath = "D:\\document\\cheque_verification\\verification\\.venv\\Scripts\\python.exe";
        // const pythonPath = "D:\\document\\Automated-Cheque-Verification-master\\cheque-verification\\.venv\\Scripts\\python.exe";
        
         //const pythonPath = "D:/document/Automated-Cheque-Verification-master/cheque-verification/.venv/Scripts/python.exe";
         
         // 2. Point to your main.py script
-        const scriptPath = "D:\\document\\Automated-Cheque-Verification-master\\cheque-verification\\main.py";
+        const scriptPath = "D:\\document\\cheque_verification\\verification\\main.py";
 
         // 3. DEFINE 'arr' HERE (The arguments for Python)
         // We pass the script path, the uploaded file path, and the account number
